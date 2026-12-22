@@ -8,7 +8,7 @@ Only the latest release of Fireguard (the version deployed at https://ouss.es/fi
 
 Please **do not** report security vulnerabilities through public GitHub issues.
 
-Instead, report them privately through [GitHub Security Advisories](https://github.com/eoussama/fireguard/security/advisories/new), or by email to [oussama.essamadi@gmail.com](mailto:oussama.essamadi@gmail.com).
+Instead, report them privately through [GitHub Security Advisories](https://github.com/eoussama/fireguard/security/advisories/new), or by email to [hi@ouss.es](https://to.ouss.es/mail).
 
 Please include as much detail as possible:
 
